@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Biller: Invoice &amp; Payment Proof</title>
+    <style>
+        :root {
+            --primary-color: #01875f;
+            --primary-dark: #006647;
+            --primary-light: #e6f4ea;
+            --text-color: #202124;
+            --secondary-text: #5f6368;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dadce0;
+            --code-bg: #f1f3f4;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 840px;
+            margin: 30px auto;
+            background: var(--card-bg);
+            padding: 44px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+            border: 1px solid var(--border-color);
+        }
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 22px;
+            margin-bottom: 28px;
+        }
+        h1 {
+            font-size: 28px;
+            color: var(--text-color);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+            font-size: 14px;
+            color: var(--secondary-text);
+        }
+        .meta span strong {
+            color: var(--text-color);
+        }
+        h2 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #eef0f2;
+        }
+        p {
+            margin-bottom: 14px;
+            font-size: 15.5px;
+        }
+        ul {
+            margin-left: 24px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 15.5px;
+        }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            background-color: var(--code-bg);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 13.5px;
+            color: #d93025;
+        }
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            word-break: break-word;
+        }
+        a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+        .intro-box {
+            background-color: var(--primary-light);
+            border-left: 4px solid var(--primary-color);
+            padding: 16px 20px;
+            border-radius: 6px;
+            margin-bottom: 24px;
+            font-size: 15px;
+        }
+        footer {
+            margin-top: 44px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 14px;
+            color: var(--secondary-text);
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+            .container {
+                padding: 24px 18px;
+                margin: 10px auto;
+            }
+            h1 {
+                font-size: 23px;
+            }
+            h2 {
+                font-size: 18.5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy for Biller: Invoice &amp; Payment Proof</h1>
+            <div class="meta">
+                <span><strong>Effective Date:</strong> December 5, 2026</span>
+                <span><strong>Developer:</strong> CCR Dev</span>
+                <span><strong>Contact Email:</strong> <a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a></span>
+                <span><strong>Package Name:</strong> <code>com.ccrdev.receiptmaker</code></span>
+            </div>
+        </header>
+
+        <div class="intro-box">
+            CCR Dev built <strong>Biller: Invoice &amp; Payment Proof</strong> as an offline-first, ad-supported utility application. This Privacy Policy explains how information is handled when you use our application.
+        </div>
+
+        <h2>1. Information You Create (Stored Locally Only)</h2>
+        <p>Biller does not require account registration, login, or cloud synchronization. All business data you enter&mdash;including business profiles, client details, invoices, payment receipts, line items, notes, signatures, and app preferences&mdash;is stored <strong>locally on your device</strong> using an offline database (Room/SQLite). CCR Dev does not collect, access, upload, or store your billing documents on external servers.</p>
+
+        <h2>2. Permissions We Use</h2>
+        <ul>
+            <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used solely to load advertisements via Google AdMob and to display/update consent preferences via Google User Messaging Platform (UMP). All core invoice and receipt creation features work offline.</li>
+            <li><strong>Storage / File Access (MediaStore &amp; System File Picker):</strong> Used only when you explicitly choose to export PDF or JPG files to your device (<code>Downloads/Biller</code> or <code>Pictures/Biller</code>), export a local JSON backup, or select a JSON backup file to restore.</li>
+        </ul>
+
+        <h2>3. Third-Party Services &amp; SDKs</h2>
+        <p>The app integrates the following Google services, which may collect device identifiers, approximate location (derived from IP), app interaction, and diagnostic data in accordance with Google&rsquo;s Privacy Policy:</p>
+        <ul>
+            <li><strong>Google AdMob:</strong> Displays non-intrusive banner and interstitial advertisements.</li>
+            <li><strong>Google User Messaging Platform (UMP):</strong> Manages user consent preferences for personalized or non-personalized ads where required by law (e.g., EEA/UK/certain US states).</li>
+        </ul>
+        <p>You can review Google&rsquo;s privacy practices at: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+
+        <h2>4. Managing Consent, Backup, and Data Deletion</h2>
+        <ul>
+            <li><strong>Ad Consent:</strong> You can review or update your ad consent preferences at any time inside the app via <strong>Settings &rarr; Privacy &amp; Ad Settings</strong>.</li>
+            <li><strong>Data Deletion:</strong> Because all documents and business profiles are stored locally on your device, you can delete individual items inside the app, clear app storage in Android Settings, or uninstall the app to permanently remove all local data. Exported PDF, JPG, and JSON files in your device folders remain under your control until you delete them.</li>
+        </ul>
+
+        <h2>5. Children&rsquo;s Privacy</h2>
+        <p>Biller is a business and productivity tool not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated Effective Date.</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, contact <strong>CCR Dev</strong> at <strong><a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a></strong>.</p>
+
+        <footer>
+            &copy; 2026 CCR Dev. All Rights Reserved.
+        </footer>
+    </div>
+</body>
+</html>
