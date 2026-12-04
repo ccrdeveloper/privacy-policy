@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Doku: Fill &amp; Sign Form PDF</title>
+    <style>
+        :root {
+            --primary-color: #01875f;
+            --primary-dark: #006647;
+            --primary-light: #e6f4ea;
+            --text-color: #202124;
+            --secondary-text: #5f6368;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dadce0;
+            --code-bg: #f1f3f4;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 840px;
+            margin: 30px auto;
+            background: var(--card-bg);
+            padding: 44px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+            border: 1px solid var(--border-color);
+        }
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 22px;
+            margin-bottom: 28px;
+        }
+        h1 {
+            font-size: 28px;
+            color: var(--text-color);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+            font-size: 14px;
+            color: var(--secondary-text);
+        }
+        .meta span strong {
+            color: var(--text-color);
+        }
+        h2 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #eef0f2;
+        }
+        p {
+            margin-bottom: 14px;
+            font-size: 15.5px;
+        }
+        ul {
+            margin-left: 24px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 15.5px;
+        }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            background-color: var(--code-bg);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 13.5px;
+            color: #d93025;
+        }
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            word-break: break-word;
+        }
+        a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+        .intro-box {
+            background-color: var(--primary-light);
+            border-left: 4px solid var(--primary-color);
+            padding: 16px 20px;
+            border-radius: 6px;
+            margin-bottom: 24px;
+            font-size: 15px;
+        }
+        footer {
+            margin-top: 44px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 14px;
+            color: var(--secondary-text);
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+            .container {
+                padding: 24px 18px;
+                margin: 10px auto;
+            }
+            h1 {
+                font-size: 23px;
+            }
+            h2 {
+                font-size: 18.5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy &mdash; Doku: Fill &amp; Sign Form PDF</h1>
+            <div class="meta">
+                <span><strong>Effective Date:</strong> December 4, 2026</span>
+                <span><strong>Developer:</strong> CCR Dev</span>
+                <span><strong>Contact Email:</strong> <a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a></span>
+                <span><strong>Package Name:</strong> <code>com.ccrdev.pdfformsigner</code></span>
+            </div>
+        </header>
+
+        <div class="intro-box">
+            Doku: Fill &amp; Sign Form PDF (&ldquo;Doku&rdquo;, &ldquo;the App&rdquo;) is developed by CCR Dev as an offline-first PDF form-filling and signing utility. We respect your privacy and designed the App so that your documents, form entries, signatures, and personal quick-fill snippets remain on your device.
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>Doku: Fill &amp; Sign Form PDF (&ldquo;Doku&rdquo;, &ldquo;the App&rdquo;) is developed by CCR Dev as an offline-first PDF form-filling and signing utility. We respect your privacy and designed the App so that your documents, form entries, signatures, and personal quick-fill snippets remain on your device.</p>
+
+        <h2>2. Data Processed Locally on Your Device</h2>
+        <p>All core PDF editing features operate 100% offline on your device without any developer-operated servers or user accounts:</p>
+        <ul>
+            <li><strong>Imported &amp; Exported PDFs:</strong> PDF files selected through the Android System File Picker (Storage Access Framework) are copied into the App&rsquo;s private local storage (<code>filesDir</code>) so you can edit drafts and export flattened PDFs offline.</li>
+            <li><strong>Form Data, Signatures &amp; Snippets:</strong> AcroForm field values, tap-to-fill text overlays, saved signatures/initials (drawn, typed, or imported), quick-fill snippets, and app preferences are stored locally in an on-device Room SQLite database.</li>
+            <li><strong>Local JSON Backups:</strong> If you choose to export or restore a JSON backup, the file is created or read directly via the location you select in the Android file picker. CCR Dev never receives or stores your backup files.</li>
+        </ul>
+
+        <h2>3. Permissions Used</h2>
+        <p>The App minimizes Android permissions:</p>
+        <ul>
+            <li><strong>Storage Access Framework (No Broad Storage Permission):</strong> The App uses Android&rsquo;s system file picker to open PDFs, signature images, and JSON backups only when you explicitly select them.</li>
+            <li><strong><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>:</strong> Used solely by Google Mobile Ads (AdMob) and Google User Messaging Platform (UMP) to check network availability, request consent where required, and load ads. Core PDF viewing, filling, signing, and exporting work completely offline without network access.</li>
+        </ul>
+
+        <h2>4. Third-Party Services (Google AdMob &amp; Google UMP)</h2>
+        <p>The App displays ads supported by Google AdMob and manages regional privacy consent using Google User Messaging Platform (UMP):</p>
+        <ul>
+            <li>Depending on your region and consent choices, Google AdMob may collect and process device identifiers (such as the Android Advertising ID), approximate location (derived from IP address), app interaction events, ad performance diagnostics, and crash/performance telemetry to serve and measure ads.</li>
+            <li>Where required by law (e.g., EEA/UK/certain US states), the App requests your consent via UMP before requesting personalized ads.</li>
+            <li>You can review or update your ad consent preferences at any time inside the App via <strong>Settings &gt; Privacy &amp; Ad Settings</strong>.</li>
+            <li>For more information, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy &amp; Terms</a>.</li>
+        </ul>
+
+        <h2>5. Data Sharing &amp; Account Deletion</h2>
+        <ul>
+            <li>CCR Dev does not operate user accounts, login systems, or private cloud servers, and does not sell or share your PDF documents, signatures, or form contents with any third party.</li>
+            <li><strong>How to Delete Your Data:</strong> You can delete individual documents, signatures, or snippets directly inside the App, or delete all local App data permanently at any time via <strong>Android Settings &gt; Apps &gt; Doku: Fill &amp; Sign Form PDF &gt; Storage &gt; Clear Data</strong> (or by uninstalling the App).</li>
+        </ul>
+
+        <h2>6. Children&rsquo;s Privacy</h2>
+        <p>The App is a general-purpose productivity utility and is not directed to children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+        <h2>7. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect app updates or regulatory requirements. Any changes will be posted on this page with an updated Effective Date. For questions, contact <a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a>.</p>
+
+        <footer>
+            &copy; 2026 CCR Dev. All Rights Reserved.
+        </footer>
+    </div>
+</body>
+</html>
