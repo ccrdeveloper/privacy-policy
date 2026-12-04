@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Simple Checklist: To-Do &amp; Tasks</title>
+    <style>
+        :root {
+            --primary-color: #01875f;
+            --primary-dark: #006647;
+            --primary-light: #e6f4ea;
+            --text-color: #202124;
+            --secondary-text: #5f6368;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dadce0;
+            --code-bg: #f1f3f4;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 840px;
+            margin: 30px auto;
+            background: var(--card-bg);
+            padding: 44px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+            border: 1px solid var(--border-color);
+        }
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 22px;
+            margin-bottom: 28px;
+        }
+        h1 {
+            font-size: 28px;
+            color: var(--text-color);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+            font-size: 14px;
+            color: var(--secondary-text);
+        }
+        .meta span strong {
+            color: var(--text-color);
+        }
+        h2 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #eef0f2;
+        }
+        p {
+            margin-bottom: 14px;
+            font-size: 15.5px;
+        }
+        ul {
+            margin-left: 24px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 15.5px;
+        }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            background-color: var(--code-bg);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 13.5px;
+            color: #d93025;
+        }
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            word-break: break-word;
+        }
+        a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+        .intro-box {
+            background-color: var(--primary-light);
+            border-left: 4px solid var(--primary-color);
+            padding: 16px 20px;
+            border-radius: 6px;
+            margin-bottom: 24px;
+            font-size: 15px;
+        }
+        footer {
+            margin-top: 44px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 14px;
+            color: var(--secondary-text);
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+            .container {
+                padding: 24px 18px;
+                margin: 10px auto;
+            }
+            h1 {
+                font-size: 23px;
+            }
+            h2 {
+                font-size: 18.5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy for Simple Checklist: To-Do &amp; Tasks</h1>
+            <div class="meta">
+                <span><strong>Effective Date:</strong> December 4, 2026</span>
+                <span><strong>Developer:</strong> CCR Dev</span>
+                <span><strong>Contact Email:</strong> <a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a></span>
+                <span><strong>Package Name:</strong> <code>com.ccrdev.ticklist</code></span>
+            </div>
+        </header>
+
+        <div class="intro-box">
+            CCR Dev built <strong>Simple Checklist: To-Do &amp; Tasks</strong> as an offline-first productivity application. This Privacy Policy explains how information is handled when you use our mobile application.
+        </div>
+
+        <h2>1. Offline-First Local Data Storage</h2>
+        <p>All checklists, tasks, 1-level sub-tasks, priorities, notes, due dates, and theme preferences (Light or Dark) you create are stored <strong>locally on your device</strong> using an on-device SQLite/Room database.</p>
+        <ul>
+            <li><strong>No Accounts or Login:</strong> We do not require registration, accounts, or passwords.</li>
+            <li><strong>No Personal Backend Servers:</strong> CCR Dev does not operate servers that collect, upload, or store your checklist content.</li>
+        </ul>
+
+        <h2>2. Permissions We Request and Why</h2>
+        <ul>
+            <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional runtime permission used solely to deliver local task reminders you explicitly schedule on your device.</li>
+            <li><strong>Local File Access (Android Storage Access Framework):</strong> Used only when you choose to export a JSON backup, export a CSV file, or restore a JSON backup from your device storage. We do not scan or access other files on your device.</li>
+            <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used exclusively by Google AdMob and Google User Messaging Platform (UMP) to request and display ads and manage your ad consent preferences. Your checklist data never leaves your device.</li>
+        </ul>
+
+        <h2>3. Third-Party Services &amp; SDKs (Advertising &amp; Consent)</h2>
+        <p>This app uses <strong>Google AdMob</strong> (to display banner and interstitial ads) and <strong>Google User Messaging Platform (UMP)</strong> (to collect and manage ad consent where required by law, such as EEA/UK).</p>
+        <p>Google AdMob and UMP may collect device identifiers (such as the Android Advertising ID), IP address, app interaction, and diagnostic data in accordance with Google&rsquo;s Privacy Policy:</p>
+        <ul>
+            <li>Google Privacy &amp; Terms: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+            <li>How Google uses information from sites or apps that use our services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></li>
+        </ul>
+        <p>You can review or update your ad consent choices anytime inside the app via <strong>Settings &gt; Privacy &amp; Ad Settings</strong>.</p>
+
+        <h2>4. Data Retention &amp; How to Delete Your Data</h2>
+        <ul>
+            <li>Your checklist data remains on your device until you delete individual lists/items, clear app data in Android Settings, or uninstall the app.</li>
+            <li>Exported JSON/CSV files remain wherever you save them until you delete them from your device storage.</li>
+        </ul>
+
+        <h2>5. Children&rsquo;s Privacy</h2>
+        <p>Simple Checklist: To-Do &amp; Tasks is a general-audience productivity app and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated effective date.</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact <strong>CCR Dev</strong> at <strong><a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a></strong>.</p>
+
+        <footer>
+            &copy; 2026 CCR Dev. All Rights Reserved.
+        </footer>
+    </div>
+</body>
+</html>
