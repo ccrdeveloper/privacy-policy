@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - HydroPal: Drink Water Log</title>
+    <style>
+        :root {
+            --primary-color: #01875f;
+            --primary-dark: #006647;
+            --primary-light: #e6f4ea;
+            --text-color: #202124;
+            --secondary-text: #5f6368;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dadce0;
+            --code-bg: #f1f3f4;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 840px;
+            margin: 30px auto;
+            background: var(--card-bg);
+            padding: 44px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+            border: 1px solid var(--border-color);
+        }
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 22px;
+            margin-bottom: 28px;
+        }
+        h1 {
+            font-size: 28px;
+            color: var(--text-color);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+            font-size: 14px;
+            color: var(--secondary-text);
+        }
+        .meta span strong {
+            color: var(--text-color);
+        }
+        h2 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #eef0f2;
+        }
+        p {
+            margin-bottom: 14px;
+            font-size: 15.5px;
+        }
+        ul {
+            margin-left: 24px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 15.5px;
+        }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            background-color: var(--code-bg);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 13.5px;
+            color: #d93025;
+        }
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            word-break: break-word;
+        }
+        a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+        .intro-box {
+            background-color: var(--primary-light);
+            border-left: 4px solid var(--primary-color);
+            padding: 16px 20px;
+            border-radius: 6px;
+            margin-bottom: 24px;
+            font-size: 15px;
+        }
+        footer {
+            margin-top: 44px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 14px;
+            color: var(--secondary-text);
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+            .container {
+                padding: 24px 18px;
+                margin: 10px auto;
+            }
+            h1 {
+                font-size: 23px;
+            }
+            h2 {
+                font-size: 18.5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy for HydroPal: Drink Water Log</h1>
+            <div class="meta">
+                <span><strong>Effective Date:</strong> December 5, 2026</span>
+                <span><strong>Developer:</strong> CCR Dev</span>
+                <span><strong>Contact Email:</strong> <a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a></span>
+                <span><strong>Package Name:</strong> <code>com.ccrdev.waterintake</code></span>
+            </div>
+        </header>
+
+        <div class="intro-box">
+            CCR Dev (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) built <strong>HydroPal: Drink Water Log</strong> as an ad-supported, offline-first hydration tracking application. This Privacy Policy explains how information is handled when you use the app.
+        </div>
+
+        <h2>1. Information You Store Locally on Your Device</h2>
+        <p>HydroPal does <strong>not</strong> require account registration, login, or a personal backend server. All hydration logs, daily goals, unit preferences (ml/oz), reminder schedules, XP/levels, accessories, and achievement badges are stored <strong>locally on your device</strong> in an on-device SQLite database (Room). We do not collect, access, or transmit your personal water intake logs to CCR Dev servers.</p>
+
+        <h2>2. Permissions Used</h2>
+        <ul>
+            <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>) &mdash; Optional:</strong> Used only if you enable local hydration reminders in Settings, to display scheduled on-device reminder notifications.</li>
+            <li><strong>Network Access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used solely to load Google AdMob advertisements and Google User Messaging Platform (UMP) consent forms when a network connection is available. The app continues to function offline if no connection is present.</li>
+            <li><strong>Storage Access Framework (Backup &amp; Export):</strong> When you choose to save a JSON backup, restore a JSON backup, or export a CSV history file, Android&rsquo;s system file picker grants temporary access only to the specific file you select.</li>
+        </ul>
+
+        <h2>3. Third-Party Services &amp; Advertising (Google AdMob &amp; UMP)</h2>
+        <p>HydroPal uses <strong>Google AdMob</strong> to display banner and non-intrusive interstitial ads, and <strong>Google User Messaging Platform (UMP)</strong> to manage user privacy and consent preferences (such as GDPR/EEA and US state privacy notices).</p>
+        <p>Google AdMob may automatically collect certain device and diagnostic data&mdash;such as Advertising ID, IP address, app interactions, and crash/performance diagnostics&mdash;to serve and measure ads in accordance with your consent choices and Google&rsquo;s Privacy Policy:</p>
+        <ul>
+            <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+            <li>How Google uses information from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></li>
+        </ul>
+        <p>You can review or update your ad consent preferences at any time inside the app via <strong>Settings &rarr; Privacy &amp; Ad Settings</strong>.</p>
+
+        <h2>4. Children&rsquo;s Privacy</h2>
+        <p>HydroPal is a general-audience hydration utility and is not directed at children under 13 (or the applicable age of digital consent in your region). We do not knowingly collect personal information from children.</p>
+
+        <h2>5. Data Retention &amp; How to Delete Your Data</h2>
+        <p>Because your hydration records are stored locally on your device:</p>
+        <ul>
+            <li>You can edit or delete individual water entries directly inside the app.</li>
+            <li>You can clear all app data at any time through your Android device&rsquo;s <strong>Settings &rarr; Apps &rarr; HydroPal &rarr; Storage &amp; cache &rarr; Clear storage</strong>, or by uninstalling the app.</li>
+            <li>Any JSON or CSV files you manually exported remain in the folder you chose until you delete them.</li>
+        </ul>
+
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Any updates will be reflected by changing the &ldquo;Effective Date&rdquo; at the top of this page.</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have questions or requests regarding this Privacy Policy, contact CCR Dev at <strong><a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a></strong>.</p>
+
+        <footer>
+            &copy; 2026 CCR Dev. All Rights Reserved.
+        </footer>
+    </div>
+</body>
+</html>
