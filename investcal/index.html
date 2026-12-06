@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Investcal</title>
+    <style>
+        :root {
+            --primary-color: #01875f;
+            --primary-dark: #006647;
+            --primary-light: #e6f4ea;
+            --text-color: #202124;
+            --secondary-text: #5f6368;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dadce0;
+            --code-bg: #f1f3f4;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 840px;
+            margin: 30px auto;
+            background: var(--card-bg);
+            padding: 44px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+            border: 1px solid var(--border-color);
+        }
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 22px;
+            margin-bottom: 28px;
+        }
+        h1 {
+            font-size: 28px;
+            color: var(--text-color);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+            font-size: 14px;
+            color: var(--secondary-text);
+        }
+        .meta span strong {
+            color: var(--text-color);
+        }
+        h2 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #eef0f2;
+        }
+        p {
+            margin-bottom: 14px;
+            font-size: 15.5px;
+        }
+        ul {
+            margin-left: 24px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 15.5px;
+        }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            background-color: var(--code-bg);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 13.5px;
+            color: #d93025;
+        }
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            word-break: break-word;
+        }
+        a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+        .intro-box {
+            background-color: var(--primary-light);
+            border-left: 4px solid var(--primary-color);
+            padding: 16px 20px;
+            border-radius: 6px;
+            margin-bottom: 24px;
+            font-size: 15px;
+        }
+        footer {
+            margin-top: 44px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 14px;
+            color: var(--secondary-text);
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+            .container {
+                padding: 24px 18px;
+                margin: 10px auto;
+            }
+            h1 {
+                font-size: 23px;
+            }
+            h2 {
+                font-size: 18.5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy for Investcal</h1>
+            <div class="meta">
+                <span><strong>Effective Date:</strong> December 7, 2026</span>
+                <span><strong>Developer:</strong> CCR Dev</span>
+                <span><strong>Contact Email:</strong> <a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a></span>
+                <span><strong>Public URL:</strong> <a href="https://ccrdeveloper.github.io/privacy-policy/investcal/" target="_blank" rel="noopener noreferrer">https://ccrdeveloper.github.io/privacy-policy/investcal/</a></span>
+            </div>
+        </header>
+
+        <div class="intro-box">
+            Investcal (&ldquo;the App&rdquo;, package <code>com.ccrdev.investcalculator</code>) is an offline-first mathematical investment scenario simulator developed by <strong>CCR Dev</strong>. We respect your privacy and are committed to transparent data practices.
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>Investcal (&ldquo;the App&rdquo;, package <code>com.ccrdev.investcalculator</code>) is an offline-first mathematical investment scenario simulator developed by <strong>CCR Dev</strong>. We respect your privacy and are committed to transparent data practices.</p>
+
+        <h2>2. Local Storage &amp; Offline-First Design</h2>
+        <ul>
+            <li><strong>No Accounts or Personal Servers:</strong> Investcal does not require user registration, login, or account creation, and CCR Dev does not operate personal backend servers to collect or store your simulation inputs.</li>
+            <li><strong>On-Device Data:</strong> All saved scenarios, portfolio allocations, currency choices, theme preferences, and simulation settings are stored locally on your device using an on-device SQLite/Room database.</li>
+            <li><strong>File Export &amp; Import:</strong> When you export CSV projections or JSON backups (or restore from a JSON file), the App uses Android&rsquo;s system Storage Access Framework (SAF) document picker so you explicitly choose where files are saved or opened. No broad external storage permission is requested.</li>
+        </ul>
+
+        <h2>3. Permissions Used</h2>
+        <ul>
+            <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>: Used solely to load Google AdMob advertisements and Google User Messaging Platform (UMP) consent forms when a network connection is available. Core simulation features work offline without interruption.</li>
+            <li><code>com.google.android.gms.permission.AD_ID</code>: Used by the Google Mobile Ads SDK for advertising and frequency/consent compliance in accordance with Android Advertising ID policies.</li>
+        </ul>
+
+        <h2>4. Third-Party Services &amp; SDKs</h2>
+        <p>Investcal integrates the following Google SDKs:</p>
+        <ul>
+            <li><strong>Google AdMob (Google Mobile Ads SDK):</strong> Displays banner and interstitial advertisements. AdMob may collect device identifiers (such as the Android Advertising ID), IP address, app interaction, and diagnostic telemetry to serve, measure, and prevent fraud on ads.</li>
+            <li><strong>Google User Messaging Platform (UMP):</strong> Manages user privacy and ad consent preferences (such as EEA/UK/US state privacy regulations). You can review or update your consent choices anytime inside the App under <strong>Settings &rarr; Privacy &amp; Ads &rarr; Privacy &amp; Ad Settings</strong>.</li>
+        </ul>
+        <p>For more information on how Google processes data, please review Google&rsquo;s Privacy &amp; Terms: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></p>
+
+        <h2>5. Educational Simulation Disclaimer</h2>
+        <p>Investcal provides mathematical scenario modeling for educational purposes only. It does not execute trades, connect to brokerage accounts, collect financial account credentials, or provide personalized financial advice.</p>
+
+        <h2>6. Children&rsquo;s Privacy</h2>
+        <p>Investcal is a general-audience educational utility and is not directed to children under 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.</p>
+
+        <h2>7. Data Retention &amp; Deletion</h2>
+        <ul>
+            <li>Because your simulation data is stored locally on your device, you can delete individual scenarios or clear all saved scenarios anytime inside the App under <strong>Settings &rarr; Saved Scenarios &amp; Backup/Export &rarr; Clear All Saved Scenarios</strong>, or by uninstalling the App / clearing App storage in Android Settings.</li>
+            <li>For advertising identifier resets or opt-out controls, use your device&rsquo;s <strong>Android Settings &rarr; Privacy &rarr; Ads</strong> or the in-app <strong>Privacy &amp; Ad Settings</strong> option.</li>
+        </ul>
+
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Updates will be posted at <code>https://ccrdeveloper.github.io/privacy-policy/investcal/</code> with a revised effective date.</p>
+
+        <h2>9. Contact Us</h2>
+        <p>If you have questions about this Privacy Policy or data practices, contact <strong>CCR Dev</strong> at <strong><a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a></strong>.</p>
+
+        <footer>
+            &copy; 2026 CCR Dev. All Rights Reserved.
+        </footer>
+    </div>
+</body>
+</html>
