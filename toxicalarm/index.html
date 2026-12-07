@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Snark Alarm: Sassy Wake Alarm</title>
+    <style>
+        :root {
+            --primary-color: #01875f;
+            --primary-dark: #006647;
+            --primary-light: #e6f4ea;
+            --text-color: #202124;
+            --secondary-text: #5f6368;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #dadce0;
+            --code-bg: #f1f3f4;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 840px;
+            margin: 30px auto;
+            background: var(--card-bg);
+            padding: 44px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+            border: 1px solid var(--border-color);
+        }
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 22px;
+            margin-bottom: 28px;
+        }
+        h1 {
+            font-size: 28px;
+            color: var(--text-color);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+            font-size: 14px;
+            color: var(--secondary-text);
+        }
+        .meta span strong {
+            color: var(--text-color);
+        }
+        h2 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #eef0f2;
+        }
+        p {
+            margin-bottom: 14px;
+            font-size: 15.5px;
+        }
+        ul {
+            margin-left: 24px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 15.5px;
+        }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            background-color: var(--code-bg);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 13.5px;
+            color: #d93025;
+        }
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            word-break: break-word;
+        }
+        a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+        .intro-box {
+            background-color: var(--primary-light);
+            border-left: 4px solid var(--primary-color);
+            padding: 16px 20px;
+            border-radius: 6px;
+            margin-bottom: 24px;
+            font-size: 15px;
+        }
+        footer {
+            margin-top: 44px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 14px;
+            color: var(--secondary-text);
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+            .container {
+                padding: 24px 18px;
+                margin: 10px auto;
+            }
+            h1 {
+                font-size: 23px;
+            }
+            h2 {
+                font-size: 18.5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy for Snark Alarm: Sassy Wake Alarm</h1>
+            <div class="meta">
+                <span><strong>Effective Date:</strong> December 7, 2026</span>
+                <span><strong>Developer:</strong> CCR Dev</span>
+                <span><strong>Contact Email:</strong> <a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a></span>
+                <span><strong>Package Name:</strong> <code>com.ccrdev.toxicalarm</code></span>
+                <span><strong>Published URL:</strong> <a href="https://ccrdeveloper.github.io/privacy-policy/toxicalarm/" target="_blank" rel="noopener noreferrer">https://ccrdeveloper.github.io/privacy-policy/toxicalarm/</a></span>
+            </div>
+        </header>
+
+        <div class="intro-box">
+            CCR Dev built <strong>Snark Alarm: Sassy Wake Alarm</strong> (&ldquo;Snark Alarm&rdquo;) as an offline-first, ad-supported alarm clock application. We respect your privacy. The app does not require user accounts, logins, cloud synchronization, or external AI servers.
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>CCR Dev built <strong>Snark Alarm: Sassy Wake Alarm</strong> (&ldquo;Snark Alarm&rdquo;) as an offline-first, ad-supported alarm clock application. We respect your privacy. The app does not require user accounts, logins, cloud synchronization, or external AI servers.</p>
+
+        <h2>2. Information Stored Locally on Your Device</h2>
+        <p>All alarm schedules, wake-up and snooze history, wake streaks, and app preferences (such as roast personality mode, colorway theme, sound/haptic settings, and motion preferences) are stored locally on your device using an on-device SQLite database (Room). CCR Dev does not collect, transmit, or have access to this local data.</p>
+        <p>When you choose to export your wake-up history to CSV or back up/restore your data in JSON format, the app uses Android&rsquo;s Storage Access Framework (SAF) so you explicitly select where the file is saved or loaded from.</p>
+
+        <h2>3. Permissions Used</h2>
+        <p>Snark Alarm requests only the permissions required for reliable alarm functionality and ad delivery:</p>
+        <ul>
+            <li><strong>Exact Alarms (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code>) &amp; <code>WAKE_LOCK</code>:</strong> To trigger scheduled alarms and snoozes accurately even when the device is idle.</li>
+            <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>) &amp; Full-Screen Intent (<code>USE_FULL_SCREEN_INTENT</code>):</strong> To display ringing alarm alerts on your lock screen and notification shade.</li>
+            <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>) &amp; <code>VIBRATE</code>:</strong> To play alarm audio and haptic vibration patterns reliably while an alarm is ringing.</li>
+            <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> To reschedule your enabled alarms automatically after your device restarts.</li>
+            <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used solely by Google Mobile Ads (AdMob) and Google User Messaging Platform (UMP) to request consent and load ads when a connection is available. Alarm functionality works completely offline.</li>
+        </ul>
+
+        <h2>4. Third-Party Services (Google AdMob &amp; Google UMP)</h2>
+        <p>Snark Alarm uses <strong>Google AdMob</strong> to display banner and interstitial ads, and <strong>Google User Messaging Platform (UMP)</strong> to manage user privacy consent where required (such as EEA/UK/relevant regions).</p>
+        <p>Google AdMob may collect and process certain device identifiers, IP address, coarse location, app interaction metrics, and diagnostic data in accordance with Google&rsquo;s Privacy Policy:</p>
+        <ul>
+            <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+            <li>How Google uses information from sites or apps that use our services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></li>
+        </ul>
+        <p>You can review or update your ad consent preferences anytime inside the app via <strong>Settings &gt; Privacy &amp; Ads &gt; Privacy &amp; Ad Settings</strong>.</p>
+
+        <h2>5. Children&rsquo;s Privacy</h2>
+        <p>Snark Alarm is not directed to children under the age of 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children.</p>
+
+        <h2>6. Data Retention and Deletion</h2>
+        <p>Because your alarms, wake history, and settings are stored locally on your device, you have full control over them:</p>
+        <ul>
+            <li>You can clear your wake-up history directly inside the app under <strong>Wake-Up History</strong>.</li>
+            <li>You can delete individual alarms anytime.</li>
+            <li>Uninstalling the app removes all locally stored app data from your device (excluding any CSV/JSON files you manually exported to your own storage).</li>
+        </ul>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>CCR Dev may update this Privacy Policy from time to time. Any updates will be posted at <a href="https://ccrdeveloper.github.io/privacy-policy/toxicalarm/" target="_blank" rel="noopener noreferrer">https://ccrdeveloper.github.io/privacy-policy/toxicalarm/</a> with a revised effective date.</p>
+
+        <h2>8. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy or data practices, contact CCR Dev at <strong><a href="mailto:ccrdevbusiness@gmail.com">ccrdevbusiness@gmail.com</a></strong>.</p>
+
+        <footer>
+            &copy; 2026 CCR Dev. All Rights Reserved.
+        </footer>
+    </div>
+</body>
+</html>
